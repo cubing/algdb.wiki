@@ -1,0 +1,1 @@
+Our robust search system will allow users to search for algs by puzzle / algset / subset / case / tags / users. 
