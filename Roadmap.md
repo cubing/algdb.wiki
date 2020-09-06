@@ -18,6 +18,7 @@
 
 - Algsets get manually configured with a pattern to match newly uploaded algs
 - Algs get automatically categorized into algsets based on what pieces they solve
+- Download algs/sets locally
 
 ### continued maintenance 
 
