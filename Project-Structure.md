@@ -1,6 +1,6 @@
-This repo is split into to parts: backend, and client
+This repo is split into to 2 parts: backend, and client
 
-### client
+### Client
 
 The client was generated with create-react-app.
 
