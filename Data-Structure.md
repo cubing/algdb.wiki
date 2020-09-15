@@ -4,9 +4,15 @@ https://github.com/cubing/algdb/blob/main/schema.graphql
 Brief overview:
 
 ### Algsets:
-- Algsets/Subsets are stored flat in the database.
 - Algsets have both cases and subsets.
+- Subsets themselves can also have cases and subsets.
 - This is done so as to handle nested subsets infinitely.
+- Algsets will have a unique code that identifies them.
+- Subsets will also have a unique code, except it represents the subset chain.
+
+*For example:*
+
+`zbll` will have subset `u`. Subset `u` could have other nested subsets, those would look like `u-nested1`, `u-nested2`. These nested subsets could also have further subsets: `u-nested1-deepernested1`. 
 
 ### Cases:
 - Algsets/Subsets have cases.
